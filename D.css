@@ -1,0 +1,4 @@
+body{background: #00b7ff;
+text-align: center;
+background: linear-gradient(90deg,rgba(0, 183, 255, 1) 0%, rgba(225, 0, 255, 1) 50%, rgba(237, 221, 83, 1) 100%);}
+ img{width: 350px; height: 450px;border-radius:10px;object-fit: cover;}
